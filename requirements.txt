@@ -1,0 +1,5 @@
+# versions used for the results of the paper (Python 3.14)
+numpy==2.5.1
+scipy==1.18.0
+qiskit==2.5.1
+matplotlib==3.11.1
