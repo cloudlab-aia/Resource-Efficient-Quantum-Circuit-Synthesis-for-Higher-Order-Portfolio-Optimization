@@ -1,7 +1,6 @@
-# Higher-order portfolio optimization with a Z2 lattice gauge mapping
+# Resource-Efficient Quantum Circuit Synthesis for Higher-Order Portfolio Optimization
 
-Code of the article *Improving the scalability of higher-order portfolio
-optimization with a Z2 lattice gauge mapping*.
+Code of the article *Resource-Efficient Quantum Circuit Synthesis for Higher-Order Portfolio Optimization*.
 
 The package selects whole numbers of shares that maximize a fourth-order utility
 (mean, variance, skewness and kurtosis) within a budget. Every decision bit is one
